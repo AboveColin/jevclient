@@ -15,10 +15,10 @@ jobs:
     permissions:
       id-token: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version: "3.x"
       - run: pip install build
       - run: python -m build
       # v1.14.2. The SHA the playbook carried predates trusted publishing: it never
